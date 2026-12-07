@@ -81,11 +81,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/aratishinde18/leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/aratishinde18/leetcode-solutions/tree/master/0038-count-and-say) |
 | [0409-longest-palindrome](https://github.com/aratishinde18/leetcode-solutions/tree/master/0409-longest-palindrome) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aratishinde18/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/aratishinde18/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/aratishinde18/leetcode-solutions/tree/master/0010-regular-expression-matching) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aratishinde18/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3693-climbing-stairs-ii](https://github.com/aratishinde18/leetcode-solutions/tree/master/3693-climbing-stairs-ii) |
 ## Sliding Window
 |  |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/aratishinde18/leetcode-solutions/tree/master/0409-longest-palindrome) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aratishinde18/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Matrix
 |  |
 | ------- |
